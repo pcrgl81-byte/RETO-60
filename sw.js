@@ -1,7 +1,4 @@
-javascript
-
-
-const CACHE_NAME = "reto60-v1";
+javascriptconst CACHE_NAME = "reto60-v2";
 
 const FILES_TO_CACHE = [
   "./",
