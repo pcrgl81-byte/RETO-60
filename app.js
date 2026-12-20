@@ -490,3 +490,5 @@ showCategories();
 
 startBtn.addEventListener("click", startGame);
 restartBtn.addEventListener("click", returnToStart);
+
+
