@@ -250,6 +250,7 @@ let time = 60;
 let timerInterval;
 let questionTimeout;
 let selectedCategory = null;
+let selectedDifficulty = "facil";
 let gameQuestions = [];
 let gameEnded = false;
 
@@ -267,6 +268,19 @@ const progressDisplay = document.getElementById("progress");
 const finalScore = document.getElementById("final-score");
 const questionImage = document.getElementById("question-image");
 const categoriesDisplay = document.getElementById("categories");
+const difficultyDisplay = document.getElementById("difficulty");
+
+difficultyDisplay.querySelectorAll("button").forEach(button => {
+  button.addEventListener("click", () => {
+    selectedDifficulty = button.dataset.level;
+
+    difficultyDisplay.querySelectorAll("button").forEach(btn => {
+      btn.classList.remove("selected");
+    });
+
+    button.classList.add("selected");
+  });
+});
 const startInfo = startScreen.querySelector("p");
 
 // Mezclar preguntas aleatoriamente
@@ -310,24 +324,12 @@ function showCategories() {
 // Preparar 10 preguntas equilibradas
 function prepareQuestions() {
   const categoryQuestions = questions.filter(
-    q => q.category === selectedCategory
+    q => q.category === selectedCategory &&
+         q.level === selectedDifficulty
   );
 
-  const easy = shuffle(
-    categoryQuestions.filter(q => q.level === "facil")
-  ).slice(0, 4);
-
-  const medium = shuffle(
-    categoryQuestions.filter(q => q.level === "medio")
-  ).slice(0, 3);
-
-  const hard = shuffle(
-    categoryQuestions.filter(q => q.level === "dificil")
-  ).slice(0, 3);
-
-  return shuffle([...easy, ...medium, ...hard]);
+  return shuffle(categoryQuestions).slice(0, 10);
 }
-
 // Comenzar partida
 function startGame() {
   if (!selectedCategory) return;
