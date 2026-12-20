@@ -1,13 +1,52 @@
-RETO 60
-¿Cuánto sabes?
-60
-10 preguntas. 60 segundos
-<script>
-  if ("serviceWorker" in navigator) {
-    window.addEventListener("load", () => {
-      navigator.serviceWorker.register("./sw.js")
-        .catch(error => console.error("Service Worker:", error));
-    });
-  }
-</script 
-¡JUGAR!
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#172554">
+  <title>RETO 60 - ¿Cuánto sabes?</title>
+  <meta name="description" content="Demuestra cuánto sabes en 60 segundos.">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>RETO 60</h1>
+    <p class="subtitle">¿Cuánto sabes?</p>
+
+    <section id="start-screen">
+      <div class="clock">60</div>
+      <p>10 preguntas. 60 segundos.</p>
+      <button id="start-btn">¡JUGAR!</button>
+    </section>
+
+    <section id="game-screen" hidden>
+      <div class="stats">
+        <span>Tiempo: <strong id="timer">60</strong>s</span>
+        <span>Puntos: <strong id="score">0</strong></span>
+      </div>
+      <h2 id="question">Pregunta</h2>
+      <div id="answers"></div>
+      <p id="progress"></p>
+    </section>
+
+    <section id="end-screen" hidden>
+      <h2>¡Reto terminado!</h2>
+      <p>Tu puntuación:</p>
+      <div class="clock" id="final-score">0</div>
+      <button id="restart-btn">VOLVER A JUGAR</button>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+  <script>
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js")
+          .catch(error => console.error("Service Worker:", error));
+      });
+    }
+  </script>
+</body>
+</html>
