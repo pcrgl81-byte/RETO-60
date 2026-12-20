@@ -1,0 +1,14 @@
+JSON
+
+
+{
+  "name": "RETO 60 - ¿Cuánto sabes?",
+  "short_name": "RETO 60",
+  "description": "Un reto de preguntas en 60 segundos.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#172554",
+  "theme_color": "#172554",
+  "orientation": "portrait"
+}
