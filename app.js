@@ -1,4 +1,3 @@
-JavaScript
 const questions = [
   {
     q: "¿Cuál es la capital de Australia?",
