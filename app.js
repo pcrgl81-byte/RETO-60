@@ -79,8 +79,6 @@ const questions = [
   { q: "¿Cuál es el número atómico del carbono?", a: ["4", "6", "8", "12"], correct: 1, image: "⚛️", category: "ciencia", level: "dificil" },
   { q: "¿Qué nombre recibe el paso directo de sólido a gas?", a: ["Condensación", "Fusión", "Sublimación", "Evaporación"], correct: 2, image: "💨", category: "ciencia", level: "dificil" },
 
-  // Las siguientes categorías continúan en el bloque 2.
-];
   // 🏛️ HISTORIA
 
   { q: "¿Quién escribió Don Quijote?", a: ["Lope de Vega", "Cervantes", "Góngora", "Quevedo"], correct: 1, image: "📚", category: "historia", level: "facil" },
@@ -241,6 +239,7 @@ const questions = [
   { q: "¿Cuánto suman los ángulos interiores de un hexágono?", a: ["540°", "600°", "720°", "900°"], correct: 2, image: "📐", category: "matematicas", level: "dificil" },
   { q: "¿Cuál es el país más pequeño del mundo por superficie?", a: ["Mónaco", "San Marino", "Liechtenstein", "Ciudad del Vaticano"], correct: 3, image: "🌍", category: "geografia", level: "medio" },
   { q: "¿Qué científico propuso el principio de incertidumbre?", a: ["Niels Bohr", "Werner Heisenberg", "Max Planck", "Erwin Schrödinger"], correct: 1, image: "⚛️", category: "ciencia", level: "dificil" },
+];
 // =====================================
 // MOTOR DEL JUEGO RETO 60
 // =====================================
