@@ -124,3 +124,49 @@ h2 {
 [hidden] {
   display: none !important;
 }
+
+#categories {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+  margin: 20px 0;
+}
+
+#categories button {
+  margin: 0;
+  min-height: 65px;
+  padding: 12px 8px;
+  font-size: 15px;
+  background: #eff6ff;
+  color: #1d4ed8;
+  border: 2px solid #bfdbfe;
+  border-radius: 14px;
+}
+
+#categories button.selected {
+  background: #2563eb;
+  color: white;
+  border-color: #1d4ed8;
+}
+
+#categories button:active {
+  transform: scale(.96);
+}
+
+#start-btn:disabled {
+  opacity: .45;
+  cursor: not-allowed;
+}
+
+.question-image {
+  font-size: 85px;
+  margin: 20px auto;
+  padding: 15px;
+  background: #eff6ff;
+  border-radius: 20px;
+  width: 150px;
+  height: 130px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
