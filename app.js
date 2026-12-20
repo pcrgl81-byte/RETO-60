@@ -313,7 +313,7 @@ function showCategories() {
       });
 
       button.classList.add("selected");
-      startBtn.disabled = false;
+      startBtn.disabled = !(selectedCategory && selectedDifficulty);
       startInfo.textContent = "10 preguntas. 60 segundos.";
     });
 
