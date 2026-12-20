@@ -1,0 +1,119 @@
+CSS
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #172554, #2563eb);
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 20px;
+}
+
+.container {
+  width: 100%;
+  max-width: 480px;
+  background: white;
+  color: #172554;
+  border-radius: 24px;
+  padding: 30px 22px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0,0,0,.25);
+}
+
+h1 {
+  font-size: 42px;
+  margin: 5px 0;
+  font-weight: 900;
+}
+
+.subtitle {
+  color: #64748b;
+  font-size: 19px;
+  margin-bottom: 25px;
+}
+
+.clock {
+  width: 130px;
+  height: 130px;
+  border: 8px solid #facc15;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  font-weight: bold;
+  margin: 25px auto;
+}
+
+button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 14px;
+  padding: 17px 30px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  width: 100%;
+  margin-top: 15px;
+}
+
+button:active {
+  transform: scale(.97);
+}
+
+.stats {
+  display: flex;
+  justify-content: space-between;
+  background: #eff6ff;
+  padding: 15px;
+  border-radius: 12px;
+  margin: 20px 0;
+}
+
+h2 {
+  font-size: 22px;
+  line-height: 1.4;
+}
+
+#answers {
+  display: grid;
+  gap: 10px;
+}
+
+#answers button {
+  background: #eff6ff;
+  color: #172554;
+  border: 2px solid #dbeafe;
+  margin: 0;
+}
+
+#answers button:disabled {
+  opacity: .7;
+}
+
+#answers button.correct {
+  background: #dcfce7;
+  border-color: #16a34a;
+}
+
+#answers button.wrong {
+  background: #fee2e2;
+  border-color: #dc2626;
+}
+
+#progress {
+  color: #64748b;
+  margin-top: 20px;
+}
+
+[hidden] {
+  display: none !important;
+}
