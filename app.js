@@ -447,7 +447,7 @@ function endGame() {
 
   finalScore.textContent = `${score}/10`;
 
-  const bestKey = `reto60-best-${selectedCategory}`;
+const bestKey = `reto60-best-${selectedCategory}-${selectedDifficulty}`;
   const best = Number(localStorage.getItem(bestKey) || 0);
 
   if (score > best) {
