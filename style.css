@@ -240,3 +240,35 @@ h2 {
   background: #dbeafe;
   transform: scale(1.05);
 }
+/* LOGOTIPO RETO60 */
+.logo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin: 20px auto 5px;
+}
+
+.logo span {
+  font-size: 45px;
+}
+
+.logo h1 {
+  font-size: 48px;
+  font-weight: 900;
+  color: #172554;
+  margin: 0;
+  letter-spacing: -2px;
+}
+
+.logo h1 span {
+  color: #2563eb;
+  font-size: inherit;
+}
+
+.tagline {
+  color: #64748b;
+  font-size: 14px;
+  font-weight: bold;
+  margin-bottom: 25px;
+}
