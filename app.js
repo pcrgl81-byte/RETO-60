@@ -513,6 +513,7 @@ statsDisplay.innerHTML = `
 `;
 
 endScreen.appendChild(statsDisplay);
+}
 // Volver al selector
 function returnToStart() {
   clearInterval(timerInterval);
