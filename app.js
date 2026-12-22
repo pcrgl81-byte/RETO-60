@@ -491,7 +491,14 @@ const bestKey = `reto60-best-${selectedCategory}-${selectedDifficulty}`;
   bestDisplay.textContent =
     `🏆 Tu récord en ${categoryName}: ${newBest}/10`;
 }
+const statsKey = "reto60-statistics";
+const stats = JSON.parse(localStorage.getItem(statsKey) || '{"games":0,"totalScore":0,"correctAnswers":0}');
 
+stats.games++;
+stats.totalScore += score;
+stats.correctAnswers += score;
+
+localStorage.setItem(statsKey, JSON.stringify(stats));
 // Volver al selector
 function returnToStart() {
   clearInterval(timerInterval);
