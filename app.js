@@ -490,7 +490,7 @@ const bestKey = `reto60-best-${selectedCategory}-${selectedDifficulty}`;
 
   bestDisplay.textContent =
     `🏆 Tu récord en ${categoryName}: ${newBest}/10`;
-}
+
 const statsKey = "reto60-statistics";
 const stats = JSON.parse(localStorage.getItem(statsKey) || '{"games":0,"totalScore":0,"correctAnswers":0}');
 
