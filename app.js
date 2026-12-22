@@ -499,6 +499,20 @@ stats.totalScore += score;
 stats.correctAnswers += score;
 
 localStorage.setItem(statsKey, JSON.stringify(stats));
+const statsDisplay = document.getElementById("game-statistics") || document.createElement("div");
+
+statsDisplay.id = "game-statistics";
+
+const average = (stats.totalScore / stats.games).toFixed(1);
+
+statsDisplay.innerHTML = `
+  <h3>📊 Tus estadísticas</h3>
+  <p>🎮 Partidas jugadas: ${stats.games}</p>
+  <p>⭐ Puntuación media: ${average}/10</p>
+  <p>✅ Respuestas correctas: ${stats.correctAnswers}</p>
+`;
+
+endScreen.appendChild(statsDisplay);
 // Volver al selector
 function returnToStart() {
   clearInterval(timerInterval);
