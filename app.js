@@ -446,7 +446,27 @@ function endGame() {
   endScreen.hidden = false;
 
   finalScore.textContent = `${score}/10`;
+let resultMessage = "";
 
+if (score <= 3) {
+  resultMessage = "💪 ¡A seguir practicando!";
+} else if (score <= 6) {
+  resultMessage = "🚀 ¡Vas progresando!";
+} else if (score <= 8) {
+  resultMessage = "🌟 ¡Muy bien!";
+} else {
+  resultMessage = "🏆 ¡Eres una máquina!";
+}
+
+let messageDisplay = document.getElementById("result-message");
+
+if (!messageDisplay) {
+  messageDisplay = document.createElement("p");
+  messageDisplay.id = "result-message";
+  finalScore.insertAdjacentElement("afterend", messageDisplay);
+}
+
+messageDisplay.textContent = resultMessage;
 const bestKey = `reto60-best-${selectedCategory}-${selectedDifficulty}`;
   const best = Number(localStorage.getItem(bestKey) || 0);
 
